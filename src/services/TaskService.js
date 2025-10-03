@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8080/api/tasks"; // replace with deployed backend URL later
+const API_URL = "https://taskmanager-backend-1-zinj.onrender.com/api/tasks"; // replace with deployed backend URL later
 
 export const getTasks = () => axios.get(API_URL);
 export const getTaskById = (id) => axios.get(`${API_URL}/${id}`);
